@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskTally</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon">✓</span>
+      <h1>TaskTally</h1>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li class="nav-item active">
+          <span class="nav-icon">□</span>
+          All Tasks
+        </li>
+        <li class="nav-item">
+          <span class="nav-icon">★</span>
+          Important
+        </li>
+        <li class="nav-item">
+          <span class="nav-icon">◷</span>
+          Today
+        </li>
+        <li class="nav-item">
+          <span class="nav-icon">▦</span>
+          Upcoming
+        </li>
+        <li class="nav-item">
+          <span class="nav-icon">✓</span>
+          Completed
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-section-label">Projects</div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li class="nav-item">
+          <span class="project-dot" style="background:#6c8fff;"></span>
+          Work
+        </li>
+        <li class="nav-item">
+          <span class="project-dot" style="background:#ff7eb3;"></span>
+          Personal
+        </li>
+        <li class="nav-item">
+          <span class="project-dot" style="background:#43d9a2;"></span>
+          Shopping
+        </li>
+        <li class="nav-item add-project">
+          <span class="nav-icon">+</span>
+          New Project
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-avatar">J</div>
+      <div class="user-info">
+        <span class="user-name">Jonny</span>
+        <span class="user-email">jonnyp413@gmail.com</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <h2 class="page-title">All Tasks</h2>
+        <span class="task-count" id="task-count">0 tasks</span>
+      </div>
+      <div class="topbar-right">
+        <button class="btn btn-ghost">Filter</button>
+        <button class="btn btn-ghost">Sort</button>
+        <button class="btn btn-primary" id="add-task-button">+ Add Task</button>
+      </div>
+    </header>
+
+    <section class="task-list-section">
+      <ul class="task-list" id="task-list"></ul>
+
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon">□</div>
+        <p>No tasks yet. Add one above to get started.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="detail-panel" id="detail-panel">
+    <div class="detail-header">
+      <h3>Task Details</h3>
+      <button class="btn btn-ghost close-btn">✕</button>
+    </div>
+  </aside>
+
+
+  <aside class="create-task-panel" id="create-task-panel">
+    <div class="detail-header">
+      <h2>Create A Task</h2>
+      <button class="btn btn-ghost close-btn" id="close-create-task">✕</button>
+    </div>
+
+    <div class="form-field">
+      <label class="field-label" for="task-name-input">Task Name</label>
+      <input
+        type="text"
+        id="task-name-input"
+        class="task-input"
+        placeholder="Enter a name for your task..."
+      />
+    </div>
+
+    <div class="form-field">
+      <label class="field-label" for="task-desc-input">Task Description</label>
+      <textarea
+        id="task-desc-input"
+        class="task-input"
+        rows="4"
+        cols="50"
+        placeholder="Describe what needs to be done..."
+      ></textarea>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
